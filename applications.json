@@ -19522,6 +19522,23 @@
     },
     {
       "categories" : [
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/FlouzMo/screenshot2clipboard/main/assets/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/FlouzMo/screenshot2clipboard",
+      "repo_url" : "https://github.com/FlouzMo/screenshot2clipboard",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Background helper that copies every new screenshot to the clipboard while macOS still saves the file, so you get both.",
+      "title" : "screenshot2clipboard"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/hcmhcs/screenTranslate/main/ScreenTranslate/Assets.xcassets/AppIcon.appiconset/icon_128x128.png",
